@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DEV LABS - School of Advance Computing</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body class="bg-gray-900 text-white overflow-x-hidden">
+    <!-- Navigation -->
+    <nav class="fixed top-0 left-0 right-0 z-50 glassmorphic-nav">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                <!-- Logo -->
+                <div class="flex items-center">
+                    <a href="index.html" class="flex items-center space-x-3">
+                        <img src="assets/logo.svg" alt="DEV LABS" class="h-10 w-10">
+                        <span class="text-xl font-bold neon-text">DEV LABS</span>
+                    </a>
+                </div>
+                
+                <!-- Desktop Navigation -->
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8">
+                        <a href="index.html" class="nav-link active">Home</a>
+                        <a href="about.html" class="nav-link">About</a>
+                        
+                        <!-- Services Dropdown -->
+                        <div class="relative dropdown">
+                            <button class="nav-link dropdown-toggle flex items-center">
+                                Services <i class="fas fa-chevron-down ml-1 text-xs"></i>
+                            </button>
+                            <div class="dropdown-menu glassmorphic-card">
+                                <a href="services.html#web-dev" class="dropdown-item">Website Development</a>
+                                <a href="services.html#app-dev" class="dropdown-item">App Development</a>
+                                <a href="services.html#custom-software" class="dropdown-item">Custom Software Solutions</a>
+                                <a href="services.html#tech-services" class="dropdown-item">Other Tech Services</a>
+                            </div>
+                        </div>
+                        
+                        <!-- Student Corner Dropdown -->
+                        <div class="relative dropdown">
+                            <button class="nav-link dropdown-toggle flex items-center">
+                                Student Corner <i class="fas fa-chevron-down ml-1 text-xs"></i>
+                            </button>
+                            <div class="dropdown-menu glassmorphic-card">
+                                <a href="courses.html" class="dropdown-item">Courses</a>
+                                <a href="courses.html#internship" class="dropdown-item">Internship Opportunities</a>
+                                <a href="student-projects.html" class="dropdown-item">Student Projects</a>
+                            </div>
+                        </div>
+                        
+                        <a href="contact.html" class="nav-link">Contact</a>
+                        <a href="courses.html" class="btn-primary">Join Now</a>
+                    </div>
+                </div>
+                
+                <!-- Mobile menu button -->
+                <div class="md:hidden">
+                    <button class="mobile-menu-toggle">
+                        <i class="fas fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Mobile menu -->
+        <div class="mobile-menu hidden md:hidden glassmorphic-card mx-4 mt-2">
+            <div class="px-2 pt-2 pb-3 space-y-1">
+                <a href="index.html" class="mobile-nav-link">Home</a>
+                <a href="about.html" class="mobile-nav-link">About</a>
+                <a href="services.html" class="mobile-nav-link">Services</a>
+                <a href="courses.html" class="mobile-nav-link">Courses</a>
+                <a href="student-projects.html" class="mobile-nav-link">Student Projects</a>
+                <a href="contact.html" class="mobile-nav-link">Contact</a>
+                <a href="courses.html" class="btn-primary w-full text-center mt-4">Join Now</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Animated Background -->
+    <div class="fixed inset-0 z-0">
+        <div class="floating-shape shape-1"></div>
+        <div class="floating-shape shape-2"></div>
+        <div class="floating-shape shape-3"></div>
+        <div class="floating-shape shape-4"></div>
+        <div class="floating-shape shape-5"></div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="min-h-screen flex items-center justify-center relative z-10 pt-32 sm:pt-40 hero-section">
+        <div class="main-container px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <!-- Left Side - Content -->
+                <div class="glassmorphic-card p-8 lg:p-12">
+                    <h1 class="text-4xl lg:text-6xl font-bold mb-6 neon-text-gradient">
+                        Welcome to DEV LABS
+                    </h1>
+                    <p class="text-lg lg:text-xl mb-8 text-gray-300 leading-relaxed">
+                        School of Advance Computing – Transforming education through technology. 
+                        We provide comprehensive learning in Computer Science along with real-world services.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <a href="courses.html" class="btn-primary text-center">
+                            <i class="fas fa-play mr-2"></i>Start Learning Today
+                        </a>
+                        <a href="services.html" class="btn-secondary text-center">
+                            <i class="fas fa-cogs mr-2"></i>Our Services
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Right Side - Visual Element -->
+                <div class="relative">
+                    <div class="hero-shapes">
+                        <div class="hero-shape shape-triangle"></div>
+                        <div class="hero-shape shape-square"></div>
+                        <div class="hero-shape shape-blob"></div>
+                        <div class="hero-shape shape-hexagon"></div>
+                        <div class="hero-shape shape-diamond"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quick Stats Section -->
+    <section class="py-20 relative z-10">
+        <div class="main-container px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+                <div class="glassmorphic-card p-6 text-center stats-card">
+                    <div class="text-3xl font-bold neon-text mb-2">100+</div>
+                    <div class="text-gray-300">Students Trained</div>
+                </div>
+                <div class="glassmorphic-card p-6 text-center stats-card">
+                    <div class="text-3xl font-bold neon-text mb-2">12+</div>
+                    <div class="text-gray-300">Courses Offered</div>
+                </div>
+                <div class="glassmorphic-card p-6 text-center stats-card">
+                    <div class="text-3xl font-bold neon-text mb-2">50+</div>
+                    <div class="text-gray-300">Projects Completed</div>
+                </div>
+                <div class="glassmorphic-card p-6 text-center stats-card">
+                    <div class="text-3xl font-bold neon-text mb-2">95%</div>
+                    <div class="text-gray-300">Success Rate</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Courses Section -->
+    <section class="py-20 relative z-10">
+        <div class="main-container px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold mb-4 neon-text-gradient">Popular Courses</h2>
+                <p class="text-xl text-gray-300">Master the latest technologies with our expert-led courses</p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="glassmorphic-card p-6 course-card">
+                    <div class="text-4xl mb-4 neon-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Full Stack Development</h3>
+                    <p class="text-gray-300 mb-4">Complete web development from frontend to backend with modern frameworks</p>
+                    <a href="courses.html" class="btn-outline">Learn More</a>
+                </div>
+                
+                <div class="glassmorphic-card p-6 course-card">
+                    <div class="text-4xl mb-4 neon-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Ethical Hacking</h3>
+                    <p class="text-gray-300 mb-4">Learn cybersecurity fundamentals and ethical hacking techniques</p>
+                    <a href="courses.html" class="btn-outline">Learn More</a>
+                </div>
+                
+                <div class="glassmorphic-card p-6 course-card">
+                    <div class="text-4xl mb-4 neon-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">AI/ML & Data Science</h3>
+                    <p class="text-gray-300 mb-4">Dive into artificial intelligence and machine learning algorithms</p>
+                    <a href="courses.html" class="btn-outline">Learn More</a>
+                </div>
+            </div>
+            
+            <div class="text-center mt-12">
+                <a href="courses.html" class="btn-primary">
+                    <i class="fas fa-graduation-cap mr-2"></i>View All Courses
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Preview Section -->
+    <section class="py-20 relative z-10">
+        <div class="main-container px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold mb-4 neon-text-gradient">Our Services</h2>
+                <p class="text-xl text-gray-300">Professional tech solutions for your business needs</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="glassmorphic-card p-6 service-card">
+                    <div class="text-3xl mb-4 neon-icon">
+                        <i class="fas fa-globe"></i>
+                    </div>
+                    <h3 class="text-lg font-bold mb-2">Website Development</h3>
+                    <p class="text-gray-300 text-sm">Custom websites and web applications</p>
+                </div>
+                
+                <div class="glassmorphic-card p-6 service-card">
+                    <div class="text-3xl mb-4 neon-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3 class="text-lg font-bold mb-2">App Development</h3>
+                    <p class="text-gray-300 text-sm">Mobile and desktop applications</p>
+                </div>
+                
+                <div class="glassmorphic-card p-6 service-card">
+                    <div class="text-3xl mb-4 neon-icon">
+                        <i class="fas fa-cogs"></i>
+                    </div>
+                    <h3 class="text-lg font-bold mb-2">Custom Software</h3>
+                    <p class="text-gray-300 text-sm">Tailored software solutions</p>
+                </div>
+                
+                <div class="glassmorphic-card p-6 service-card">
+                    <div class="text-3xl mb-4 neon-icon">
+                        <i class="fas fa-server"></i>
+                    </div>
+                    <h3 class="text-lg font-bold mb-2">Tech Services</h3>
+                    <p class="text-gray-300 text-sm">IT consulting and support</p>
+                </div>
+            </div>
+            
+            <div class="text-center mt-12">
+                <a href="services.html" class="btn-primary">
+                    <i class="fas fa-briefcase mr-2"></i>View All Services
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action Section -->
+    <section class="py-20 relative z-10">
+        <div class="main-container px-4 sm:px-6 lg:px-8">
+            <div class="max-w-4xl mx-auto text-center">
+                <div class="glassmorphic-card p-12">
+                    <h2 class="text-4xl font-bold mb-6 neon-text-gradient">Ready to Start Your Tech Journey?</h2>
+                    <p class="text-xl text-gray-300 mb-8">
+                        Join thousands of students who have transformed their careers with DEV LABS
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                        <a href="courses.html" class="btn-primary">
+                            <i class="fas fa-rocket mr-2"></i>Start Learning Now
+                        </a>
+                        <a href="contact.html" class="btn-secondary">
+                            <i class="fas fa-comments mr-2"></i>Get in Touch
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black bg-opacity-50 py-12 relative z-10">
+        <div class="main-container px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <div class="flex items-center space-x-3 mb-4">
+                        <img src="assets/logo.svg" alt="DEV LABS" class="h-8 w-8">
+                        <span class="text-xl font-bold neon-text">DEV LABS</span>
+                    </div>
+                    <p class="text-gray-400">School of Advance Computing - Transforming education through technology.</p>
+                </div>
+                
+                <div>
+                    <h3 class="text-lg font-semibold mb-4 neon-text">Quick Links</h3>
+                    <ul class="space-y-2">
+                        <li><a href="about.html" class="text-gray-400 hover:text-cyan-400 transition-colors">About Us</a></li>
+                        <li><a href="courses.html" class="text-gray-400 hover:text-cyan-400 transition-colors">Courses</a></li>
+                        <li><a href="services.html" class="text-gray-400 hover:text-cyan-400 transition-colors">Services</a></li>
+                        <li><a href="contact.html" class="text-gray-400 hover:text-cyan-400 transition-colors">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="text-lg font-semibold mb-4 neon-text">Contact Info</h3>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><i class="fas fa-phone mr-2 text-cyan-400"></i>+91 93348 26617</li>
+                        <li><i class="fas fa-envelope mr-2 text-cyan-400"></i>mail2devlabs@gmail.com</li>
+                        <li><i class="fas fa-map-marker-alt mr-2 text-cyan-400"></i>Dighi Kala East, Near TVS Agency, Hajipur, 844102</li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="text-lg font-semibold mb-4 neon-text">Follow Us</h3>
+                    <div class="flex space-x-4">
+                        <a href="https://instagram.com/devlabs.org.in" class="text-cyan-400 hover:text-purple-400 transition-colors">
+                            <i class="fab fa-instagram text-xl"></i>
+                        </a>
+                        <a href="#" class="text-cyan-400 hover:text-purple-400 transition-colors">
+                            <i class="fab fa-facebook text-xl"></i>
+                        </a>
+                        <a href="#" class="text-cyan-400 hover:text-purple-400 transition-colors">
+                            <i class="fab fa-linkedin text-xl"></i>
+                        </a>
+                        <a href="#" class="text-cyan-400 hover:text-purple-400 transition-colors">
+                            <i class="fab fa-twitter text-xl"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
+                <p>&copy; 2024 DEV LABS. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Contact Button -->
+    <div class="floating-contact-btn">
+        <a href="https://wa.me/919334826617" target="_blank" class="contact-btn-link">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="js/main.js"></script>
+</body>
+</html>

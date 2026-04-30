@@ -1,0 +1,627 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Courses - DEV LABS</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-gray-900 text-white overflow-x-hidden">
+    <!-- Navigation -->
+    <nav class="fixed top-0 left-0 right-0 z-50 glassmorphic-nav">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                <!-- Logo -->
+                <div class="flex items-center">
+                    <a href="index.html" class="flex items-center space-x-3">
+                        <img src="assets/logo.svg" alt="DEV LABS" class="h-10 w-10">
+                        <span class="text-xl font-bold neon-text">DEV LABS</span>
+                    </a>
+                </div>
+                
+                <!-- Desktop Navigation -->
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8">
+                        <a href="index.html" class="nav-link">Home</a>
+                        <a href="about.html" class="nav-link">About</a>
+                        
+                        <!-- Services Dropdown -->
+                        <div class="relative dropdown">
+                            <button class="nav-link dropdown-toggle flex items-center">
+                                Services <i class="fas fa-chevron-down ml-1 text-xs"></i>
+                            </button>
+                            <div class="dropdown-menu glassmorphic-card">
+                                <a href="services.html#web-dev" class="dropdown-item">Website Development</a>
+                                <a href="services.html#app-dev" class="dropdown-item">App Development</a>
+                                <a href="services.html#custom-software" class="dropdown-item">Custom Software Solutions</a>
+                                <a href="services.html#tech-services" class="dropdown-item">Other Tech Services</a>
+                            </div>
+                        </div>
+                        
+                        <!-- Student Corner Dropdown -->
+                        <div class="relative dropdown">
+                            <button class="nav-link dropdown-toggle flex items-center active">
+                                Student Corner <i class="fas fa-chevron-down ml-1 text-xs"></i>
+                            </button>
+                            <div class="dropdown-menu glassmorphic-card">
+                                <a href="courses.html" class="dropdown-item">Courses</a>
+                                <a href="#internship" class="dropdown-item">Internship Opportunities</a>
+                                <a href="student-projects.html" class="dropdown-item">Student Projects</a>
+                            </div>
+                        </div>
+                        
+                        <a href="contact.html" class="nav-link">Contact</a>
+                        <a href="#course-plans" class="btn-primary">Join Now</a>
+                    </div>
+                </div>
+                
+                <!-- Mobile menu button -->
+                <div class="md:hidden">
+                    <button class="mobile-menu-toggle">
+                        <i class="fas fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Mobile menu -->
+        <div class="mobile-menu hidden md:hidden glassmorphic-card mx-4 mt-2">
+            <div class="px-2 pt-2 pb-3 space-y-1">
+                <a href="index.html" class="mobile-nav-link">Home</a>
+                <a href="about.html" class="mobile-nav-link">About</a>
+                <a href="services.html" class="mobile-nav-link">Services</a>
+                <a href="courses.html" class="mobile-nav-link">Courses</a>
+                <a href="student-projects.html" class="mobile-nav-link">Student Projects</a>
+                <a href="contact.html" class="mobile-nav-link">Contact</a>
+                <a href="#course-plans" class="btn-primary w-full text-center mt-4">Join Now</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Animated Background -->
+    <div class="fixed inset-0 z-0">
+        <div class="floating-shape shape-1"></div>
+        <div class="floating-shape shape-2"></div>
+        <div class="floating-shape shape-3"></div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="py-32 relative z-10">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <div class="glassmorphic-card p-8">
+                <h1 class="text-4xl lg:text-5xl font-bold mb-6 neon-text-gradient">Our Courses</h1>
+                <p class="text-xl text-gray-300">Master the latest technologies and build a successful career in tech</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Course Categories Section -->
+    <section class="py-20 relative z-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold mb-4 neon-text-gradient">Available Courses</h2>
+                <p class="text-xl text-gray-300">Choose from our comprehensive range of technology courses</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+                <!-- Full Stack Development -->
+                <div class="glassmorphic-card p-6 course-card">
+                    <div class="text-4xl mb-4 neon-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3 class="text-lg font-bold mb-3">Full Stack Development</h3>
+                    <p class="text-gray-300 text-sm">Complete web development from frontend to backend</p>
+                </div>
+                
+                <!-- Ethical Hacking -->
+                <div class="glassmorphic-card p-6 course-card">
+                    <div class="text-4xl mb-4 neon-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3 class="text-lg font-bold mb-3">Ethical Hacking</h3>
+                    <p class="text-gray-300 text-sm">Cybersecurity fundamentals and penetration testing</p>
+                </div>
+                
+                <!-- Hardware & Networking -->
+                <div class="glassmorphic-card p-6 course-card">
+                    <div class="text-4xl mb-4 neon-icon">
+                        <i class="fas fa-network-wired"></i>
+                    </div>
+                    <h3 class="text-lg font-bold mb-3">Hardware & Networking</h3>
+                    <p class="text-gray-300 text-sm">Computer hardware and network administration</p>
+                </div>
+                
+                <!-- DCA, ADCA, MS Office -->
+                <div class="glassmorphic-card p-6 course-card">
+                    <div class="text-4xl mb-4 neon-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <h3 class="text-lg font-bold mb-3">DCA, ADCA, MS Office</h3>
+                    <p class="text-gray-300 text-sm">Computer fundamentals and office applications</p>
+                </div>
+                
+                <!-- Programming Languages -->
+                <div class="glassmorphic-card p-6 course-card">
+                    <div class="text-4xl mb-4 neon-icon">
+                        <i class="fas fa-laptop-code"></i>
+                    </div>
+                    <h3 class="text-lg font-bold mb-3">C, C++, Java, Python</h3>
+                    <p class="text-gray-300 text-sm">Master popular programming languages</p>
+                </div>
+                
+                <!-- Graphics Designing -->
+                <div class="glassmorphic-card p-6 course-card">
+                    <div class="text-4xl mb-4 neon-icon">
+                        <i class="fas fa-palette"></i>
+                    </div>
+                    <h3 class="text-lg font-bold mb-3">Graphics Designing</h3>
+                    <p class="text-gray-300 text-sm">Visual design and creative software mastery</p>
+                </div>
+                
+                <!-- WordPress -->
+                <div class="glassmorphic-card p-6 course-card">
+                    <div class="text-4xl mb-4 neon-icon">
+                        <i class="fab fa-wordpress"></i>
+                    </div>
+                    <h3 class="text-lg font-bold mb-3">WordPress</h3>
+                    <p class="text-gray-300 text-sm">Website development with WordPress CMS</p>
+                </div>
+                
+                <!-- Digital Forensics -->
+                <div class="glassmorphic-card p-6 course-card">
+                    <div class="text-4xl mb-4 neon-icon">
+                        <i class="fas fa-search"></i>
+                    </div>
+                    <h3 class="text-lg font-bold mb-3">Digital Forensics</h3>
+                    <p class="text-gray-300 text-sm">Investigation and analysis of digital evidence</p>
+                </div>
+                
+                <!-- System Administration -->
+                <div class="glassmorphic-card p-6 course-card">
+                    <div class="text-4xl mb-4 neon-icon">
+                        <i class="fas fa-server"></i>
+                    </div>
+                    <h3 class="text-lg font-bold mb-3">Windows/Linux Administration</h3>
+                    <p class="text-gray-300 text-sm">System administration and server management</p>
+                </div>
+                
+                <!-- Cloud Computing -->
+                <div class="glassmorphic-card p-6 course-card">
+                    <div class="text-4xl mb-4 neon-icon">
+                        <i class="fas fa-cloud"></i>
+                    </div>
+                    <h3 class="text-lg font-bold mb-3">Cloud Computing</h3>
+                    <p class="text-gray-300 text-sm">AWS, Azure, and cloud infrastructure</p>
+                </div>
+                
+                <!-- Data Science -->
+                <div class="glassmorphic-card p-6 course-card">
+                    <div class="text-4xl mb-4 neon-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3 class="text-lg font-bold mb-3">Data Science</h3>
+                    <p class="text-gray-300 text-sm">Data analysis, visualization, and predictive modeling</p>
+                </div>
+                
+                <!-- AI/ML -->
+                <div class="glassmorphic-card p-6 course-card">
+                    <div class="text-4xl mb-4 neon-icon">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <h3 class="text-lg font-bold mb-3">AI/ML</h3>
+                    <p class="text-gray-300 text-sm">Machine learning and artificial intelligence</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Course Plans Section -->
+    <section id="course-plans" class="py-20 relative z-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold mb-4 neon-text-gradient">Course Plans</h2>
+                <p class="text-xl text-gray-300">Choose the perfect learning path for your career goals</p>
+            </div>
+            
+            <div class="grid lg:grid-cols-3 gap-8">
+                <!-- 3 Month Plan -->
+                <div class="glassmorphic-card p-8 course-plan">
+                    <div class="text-center mb-6">
+                        <div class="text-4xl mb-4 neon-icon">
+                            <i class="fas fa-seedling"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-2 neon-text">3 Month Plan</h3>
+                        <p class="text-cyan-400 font-semibold">For Beginners & Students</p>
+                        <p class="text-gray-300 text-sm mt-2">Build Strong Foundations</p>
+                    </div>
+                    
+                    <div class="mb-6">
+                        <h4 class="text-lg font-semibold mb-3 text-cyan-400">Includes courses:</h4>
+                        <ul class="space-y-2 text-gray-300">
+                            <li class="flex items-center"><i class="fas fa-check text-cyan-400 mr-2 text-sm"></i>DCA – Diploma in Computer Applications</li>
+                            <li class="flex items-center"><i class="fas fa-check text-cyan-400 mr-2 text-sm"></i>MS Office (Word, Excel, PowerPoint)</li>
+                            <li class="flex items-center"><i class="fas fa-check text-cyan-400 mr-2 text-sm"></i>C Programming (Basics)</li>
+                            <li class="flex items-center"><i class="fas fa-check text-cyan-400 mr-2 text-sm"></i>Hardware & Networking (Introduction)</li>
+                            <li class="flex items-center"><i class="fas fa-check text-cyan-400 mr-2 text-sm"></i>WordPress (Website Building Basics)</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="mb-6">
+                        <h4 class="text-lg font-semibold mb-3 text-purple-400">Benefits:</h4>
+                        <ul class="space-y-2 text-gray-300">
+                            <li class="flex items-center"><i class="fas fa-star text-purple-400 mr-2 text-sm"></i>1 Workshop + Certificate</li>
+                            <li class="flex items-center"><i class="fas fa-star text-purple-400 mr-2 text-sm"></i>Mini Project + Assessment</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="text-center">
+                        <a href="contact.html" class="btn-outline w-full">Get Started</a>
+                    </div>
+                </div>
+                
+                <!-- 6 Month Plan -->
+                <div class="glassmorphic-card p-8 course-plan popular-plan">
+                    <div class="absolute -top-3 left-1/2 transform -translate-x-1/2">
+                        <span class="bg-gradient-to-r from-cyan-500 to-purple-500 text-white px-4 py-1 text-sm font-semibold rounded-full">Most Popular</span>
+                    </div>
+                    <div class="text-center mb-6">
+                        <div class="text-4xl mb-4 neon-icon">
+                            <i class="fas fa-rocket"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-2 neon-text">6 Month Plan</h3>
+                        <p class="text-cyan-400 font-semibold">For Intermediate Learners</p>
+                        <p class="text-gray-300 text-sm mt-2">Job Seekers & Freelancers</p>
+                    </div>
+                    
+                    <div class="mb-6">
+                        <h4 class="text-lg font-semibold mb-3 text-cyan-400">Includes courses:</h4>
+                        <ul class="space-y-2 text-gray-300">
+                            <li class="flex items-center"><i class="fas fa-check text-cyan-400 mr-2 text-sm"></i>ADCA – Advanced Diploma in Computer Applications</li>
+                            <li class="flex items-center"><i class="fas fa-check text-cyan-400 mr-2 text-sm"></i>C, C++, Java, Python</li>
+                            <li class="flex items-center"><i class="fas fa-check text-cyan-400 mr-2 text-sm"></i>Graphic Designing</li>
+                            <li class="flex items-center"><i class="fas fa-check text-cyan-400 mr-2 text-sm"></i>Digital Forensics (Basics)</li>
+                            <li class="flex items-center"><i class="fas fa-check text-cyan-400 mr-2 text-sm"></i>Linux/Windows Admin (Basics)</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="mb-6">
+                        <h4 class="text-lg font-semibold mb-3 text-purple-400">Benefits:</h4>
+                        <ul class="space-y-2 text-gray-300">
+                            <li class="flex items-center"><i class="fas fa-star text-purple-400 mr-2 text-sm"></i>Internship & Project Support</li>
+                            <li class="flex items-center"><i class="fas fa-star text-purple-400 mr-2 text-sm"></i>1 Workshop + Mini Project + Certificate</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="text-center">
+                        <a href="contact.html" class="btn-primary w-full">Choose This Plan</a>
+                    </div>
+                </div>
+                
+                <!-- 12 Month Plan -->
+                <div class="glassmorphic-card p-8 course-plan">
+                    <div class="text-center mb-6">
+                        <div class="text-4xl mb-4 neon-icon">
+                            <i class="fas fa-crown"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-2 neon-text">12 Month Plan</h3>
+                        <p class="text-cyan-400 font-semibold">For Career-Focused Learners</p>
+                        <p class="text-gray-300 text-sm mt-2">Industry Professionals</p>
+                    </div>
+                    
+                    <div class="mb-6">
+                        <h4 class="text-lg font-semibold mb-3 text-cyan-400">Includes courses:</h4>
+                        <ul class="space-y-2 text-gray-300">
+                            <li class="flex items-center"><i class="fas fa-check text-cyan-400 mr-2 text-sm"></i>Full Stack Development (200+ Projects)</li>
+                            <li class="flex items-center"><i class="fas fa-check text-cyan-400 mr-2 text-sm"></i>Data Science, AI/ML</li>
+                            <li class="flex items-center"><i class="fas fa-check text-cyan-400 mr-2 text-sm"></i>Cyber Security (Basics to Advanced)</li>
+                            <li class="flex items-center"><i class="fas fa-check text-cyan-400 mr-2 text-sm"></i>Cloud Computing</li>
+                            <li class="flex items-center"><i class="fas fa-check text-cyan-400 mr-2 text-sm"></i>Digital Forensics (Advanced)</li>
+                            <li class="flex items-center"><i class="fas fa-check text-cyan-400 mr-2 text-sm"></i>Windows/Linux Admin (Advanced)</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="mb-6">
+                        <h4 class="text-lg font-semibold mb-3 text-purple-400">Benefits:</h4>
+                        <ul class="space-y-2 text-gray-300">
+                            <li class="flex items-center"><i class="fas fa-star text-purple-400 mr-2 text-sm"></i>2 Workshops + Full Certification Support</li>
+                            <li class="flex items-center"><i class="fas fa-star text-purple-400 mr-2 text-sm"></i>Industry Mentorship & Job Placement</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="text-center">
+                        <a href="contact.html" class="btn-outline w-full">Premium Plan</a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Call to Action -->
+            <div class="text-center mt-16">
+                <div class="glassmorphic-card p-8">
+                    <h3 class="text-2xl font-bold mb-4 neon-text-gradient">Ready to Start Your Learning Journey?</h3>
+                    <p class="text-lg text-gray-300 mb-6">
+                        Join thousands of students who have transformed their careers with DEV LABS
+                    </p>
+                    <a href="contact.html" class="btn-primary">
+                        <i class="fas fa-graduation-cap mr-2"></i>Join Our Course
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Internship Section -->
+    <section id="internship" class="py-20 relative z-10">
+        <div class="main-container px-4 sm:px-6 lg:px-8">
+            <div class="glassmorphic-card p-8">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl font-bold mb-4 neon-text-gradient">Internship Opportunities at DEV LABS</h2>
+                    <p class="text-xl text-gray-300">Gain real-world experience with mentorship, certificates, and project exposure</p>
+                </div>
+                
+                <!-- Internship Categories -->
+                <div class="space-y-8">
+                    <!-- Office Intern Roles -->
+                    <div class="glassmorphic-card p-6">
+                        <div class="flex items-center mb-4">
+                            <div class="text-3xl mr-4 neon-icon">
+                                <i class="fas fa-building"></i>
+                            </div>
+                            <h3 class="text-2xl font-bold neon-text">Office Intern Roles</h3>
+                        </div>
+                        <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-4">
+                            <div class="glassmorphic-card p-4 text-center">
+                                <i class="fas fa-bullhorn text-xl mb-2 neon-icon"></i>
+                                <h4 class="font-semibold">Marketing</h4>
+                            </div>
+                            <div class="glassmorphic-card p-4 text-center">
+                                <i class="fas fa-handshake text-xl mb-2 neon-icon"></i>
+                                <h4 class="font-semibold">Sales</h4>
+                            </div>
+                            <div class="glassmorphic-card p-4 text-center">
+                                <i class="fas fa-chart-line text-xl mb-2 neon-icon"></i>
+                                <h4 class="font-semibold">Business Development</h4>
+                            </div>
+                            <div class="glassmorphic-card p-4 text-center">
+                                <i class="fas fa-users text-xl mb-2 neon-icon"></i>
+                                <h4 class="font-semibold">HR</h4>
+                            </div>
+                            <div class="glassmorphic-card p-4 text-center">
+                                <i class="fas fa-cogs text-xl mb-2 neon-icon"></i>
+                                <h4 class="font-semibold">Management</h4>
+                            </div>
+                            <div class="glassmorphic-card p-4 text-center">
+                                <i class="fas fa-phone text-xl mb-2 neon-icon"></i>
+                                <h4 class="font-semibold">Telecaller</h4>
+                            </div>
+                            <div class="glassmorphic-card p-4 text-center">
+                                <i class="fas fa-clipboard text-xl mb-2 neon-icon"></i>
+                                <h4 class="font-semibold">Office Administration</h4>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- DEV Intern Roles -->
+                    <div class="glassmorphic-card p-6">
+                        <div class="flex items-center mb-4">
+                            <div class="text-3xl mr-4 neon-icon">
+                                <i class="fas fa-code"></i>
+                            </div>
+                            <h3 class="text-2xl font-bold neon-text">DEV Intern Roles</h3>
+                        </div>
+                        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-4">
+                            <div class="glassmorphic-card p-4 text-center">
+                                <i class="fas fa-laptop-code text-xl mb-2 neon-icon"></i>
+                                <h4 class="font-semibold">Front-End Development</h4>
+                            </div>
+                            <div class="glassmorphic-card p-4 text-center">
+                                <i class="fas fa-server text-xl mb-2 neon-icon"></i>
+                                <h4 class="font-semibold">Back-End Development</h4>
+                            </div>
+                            <div class="glassmorphic-card p-4 text-center">
+                                <i class="fas fa-palette text-xl mb-2 neon-icon"></i>
+                                <h4 class="font-semibold">Graphics, UI & UX Design</h4>
+                            </div>
+                            <div class="glassmorphic-card p-4 text-center">
+                                <i class="fas fa-chalkboard-teacher text-xl mb-2 neon-icon"></i>
+                                <h4 class="font-semibold">Educator</h4>
+                            </div>
+                            <div class="glassmorphic-card p-4 text-center">
+                                <i class="fas fa-user-tie text-xl mb-2 neon-icon"></i>
+                                <h4 class="font-semibold">Technical Lead</h4>
+                            </div>
+                            <div class="glassmorphic-card p-4 text-center">
+                                <i class="fas fa-share-alt text-xl mb-2 neon-icon"></i>
+                                <h4 class="font-semibold">Digital Marketing</h4>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Training + DEV Intern Roles -->
+                    <div class="glassmorphic-card p-6">
+                        <div class="flex items-center mb-4">
+                            <div class="text-3xl mr-4 neon-icon">
+                                <i class="fas fa-graduation-cap"></i>
+                            </div>
+                            <h3 class="text-2xl font-bold neon-text">Training + DEV Intern Roles</h3>
+                        </div>
+                        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-4">
+                            <div class="glassmorphic-card p-4 text-center">
+                                <i class="fas fa-globe text-xl mb-2 neon-icon"></i>
+                                <h4 class="font-semibold">Web Development</h4>
+                                <p class="text-xs text-gray-400">Front-End / Back-End / MERN Stack</p>
+                            </div>
+                            <div class="glassmorphic-card p-4 text-center">
+                                <i class="fas fa-bullhorn text-xl mb-2 neon-icon"></i>
+                                <h4 class="font-semibold">Digital Marketing</h4>
+                            </div>
+                            <div class="glassmorphic-card p-4 text-center">
+                                <i class="fab fa-wordpress text-xl mb-2 neon-icon"></i>
+                                <h4 class="font-semibold">WordPress & CMS</h4>
+                            </div>
+                            <div class="glassmorphic-card p-4 text-center">
+                                <i class="fas fa-laptop-code text-xl mb-2 neon-icon"></i>
+                                <h4 class="font-semibold">SDE</h4>
+                                <p class="text-xs text-gray-400">C, C++, Java & Python</p>
+                            </div>
+                            <div class="glassmorphic-card p-4 text-center">
+                                <i class="fas fa-paint-brush text-xl mb-2 neon-icon"></i>
+                                <h4 class="font-semibold">Graphics, UI & UX</h4>
+                            </div>
+                            <div class="glassmorphic-card p-4 text-center">
+                                <i class="fab fa-google text-xl mb-2 neon-icon"></i>
+                                <h4 class="font-semibold">Google Workspace</h4>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Training + Technical Intern Roles -->
+                    <div class="glassmorphic-card p-6">
+                        <div class="flex items-center mb-4">
+                            <div class="text-3xl mr-4 neon-icon">
+                                <i class="fas fa-tools"></i>
+                            </div>
+                            <h3 class="text-2xl font-bold neon-text">Training + Technical Intern Roles</h3>
+                        </div>
+                        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-4">
+                            <div class="glassmorphic-card p-4 text-center">
+                                <i class="fas fa-network-wired text-xl mb-2 neon-icon"></i>
+                                <h4 class="font-semibold">IT Administration</h4>
+                            </div>
+                            <div class="glassmorphic-card p-4 text-center">
+                                <i class="fas fa-shield-alt text-xl mb-2 neon-icon"></i>
+                                <h4 class="font-semibold">Cybersecurity</h4>
+                            </div>
+                            <div class="glassmorphic-card p-4 text-center">
+                                <i class="fab fa-linux text-xl mb-2 neon-icon"></i>
+                                <h4 class="font-semibold">Linux Administration</h4>
+                            </div>
+                            <div class="glassmorphic-card p-4 text-center">
+                                <i class="fab fa-windows text-xl mb-2 neon-icon"></i>
+                                <h4 class="font-semibold">Windows Administration</h4>
+                            </div>
+                            <div class="glassmorphic-card p-4 text-center">
+                                <i class="fas fa-project-diagram text-xl mb-2 neon-icon"></i>
+                                <h4 class="font-semibold">Network Engineering</h4>
+                            </div>
+                            <div class="glassmorphic-card p-4 text-center">
+                                <i class="fas fa-search text-xl mb-2 neon-icon"></i>
+                                <h4 class="font-semibold">Digital Forensics</h4>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Benefits -->
+                <div class="glassmorphic-card p-6 mt-8">
+                    <h3 class="text-xl font-bold mb-4 neon-text text-center">Internship Benefits</h3>
+                    <div class="grid md:grid-cols-3 gap-6">
+                        <div class="text-center">
+                            <i class="fas fa-user-graduate text-3xl mb-3 neon-icon"></i>
+                            <h4 class="font-semibold mb-2">Mentorship</h4>
+                            <p class="text-sm text-gray-300">Guidance from industry professionals</p>
+                        </div>
+                        <div class="text-center">
+                            <i class="fas fa-certificate text-3xl mb-3 neon-icon"></i>
+                            <h4 class="font-semibold mb-2">Certificates</h4>
+                            <p class="text-sm text-gray-300">Industry-recognized certifications</p>
+                        </div>
+                        <div class="text-center">
+                            <i class="fas fa-project-diagram text-3xl mb-3 neon-icon"></i>
+                            <h4 class="font-semibold mb-2">Real Projects</h4>
+                            <p class="text-sm text-gray-300">Hands-on experience with live projects</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="text-center mt-8">
+                    <p class="text-lg text-gray-300 mb-6">
+                        Available in our professional office setup for both technical and non-technical students
+                    </p>
+                    <a href="contact.html" class="btn-primary">
+                        <i class="fas fa-briefcase mr-2"></i>Apply for Internship
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black bg-opacity-50 py-12 relative z-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <div class="flex items-center space-x-3 mb-4">
+                        <img src="assets/logo.svg" alt="DEV LABS" class="h-8 w-8">
+                        <span class="text-xl font-bold neon-text">DEV LABS</span>
+                    </div>
+                    <p class="text-gray-400">School of Advance Computing - Transforming education through technology.</p>
+                </div>
+                
+                <div>
+                    <h3 class="text-lg font-semibold mb-4 neon-text">Quick Links</h3>
+                    <ul class="space-y-2">
+                        <li><a href="about.html" class="text-gray-400 hover:text-cyan-400 transition-colors">About Us</a></li>
+                        <li><a href="courses.html" class="text-gray-400 hover:text-cyan-400 transition-colors">Courses</a></li>
+                        <li><a href="services.html" class="text-gray-400 hover:text-cyan-400 transition-colors">Services</a></li>
+                        <li><a href="contact.html" class="text-gray-400 hover:text-cyan-400 transition-colors">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="text-lg font-semibold mb-4 neon-text">Contact Info</h3>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><i class="fas fa-phone mr-2"></i>+91 93348 26617</li>
+                        <li><i class="fas fa-envelope mr-2"></i>mail2devlabs@gmail.com</li>
+                        <li><i class="fas fa-map-marker-alt mr-2"></i>Dighi Kala East, Near TVS Agency, Hajipur, 844102</li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="text-lg font-semibold mb-4 neon-text">Follow Us</h3>
+                    <div class="flex space-x-4">
+                        <a href="https://instagram.com/devlabs.org.in" class="text-cyan-400 hover:text-purple-400 transition-colors">
+                            <i class="fab fa-instagram text-xl"></i>
+                        </a>
+                        <a href="#" class="text-cyan-400 hover:text-purple-400 transition-colors">
+                            <i class="fab fa-facebook text-xl"></i>
+                        </a>
+                        <a href="#" class="text-cyan-400 hover:text-purple-400 transition-colors">
+                            <i class="fab fa-linkedin text-xl"></i>
+                        </a>
+                        <a href="#" class="text-cyan-400 hover:text-purple-400 transition-colors">
+                            <i class="fab fa-twitter text-xl"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
+                <p>&copy; 2024 DEV LABS. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Contact Button -->
+    <div class="floating-contact-btn">
+        <a href="https://wa.me/919334826617" target="_blank" class="contact-btn-link">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="js/main.js"></script>
+</body>
+</html>

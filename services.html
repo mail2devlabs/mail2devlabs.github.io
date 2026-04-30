@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services - DEV LABS</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-gray-900 text-white overflow-x-hidden">
+    <!-- Navigation -->
+    <nav class="fixed top-0 left-0 right-0 z-50 glassmorphic-nav">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                <!-- Logo -->
+                <div class="flex items-center">
+                    <a href="index.html" class="flex items-center space-x-3">
+                        <img src="assets/logo.svg" alt="DEV LABS" class="h-10 w-10">
+                        <span class="text-xl font-bold neon-text">DEV LABS</span>
+                    </a>
+                </div>
+                
+                <!-- Desktop Navigation -->
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8">
+                        <a href="index.html" class="nav-link">Home</a>
+                        <a href="about.html" class="nav-link">About</a>
+                        
+                        <!-- Services Dropdown -->
+                        <div class="relative dropdown">
+                            <button class="nav-link dropdown-toggle flex items-center active">
+                                Services <i class="fas fa-chevron-down ml-1 text-xs"></i>
+                            </button>
+                            <div class="dropdown-menu glassmorphic-card">
+                                <a href="#web-dev" class="dropdown-item">Website Development</a>
+                                <a href="#app-dev" class="dropdown-item">App Development</a>
+                                <a href="#custom-software" class="dropdown-item">Custom Software Solutions</a>
+                                <a href="#tech-services" class="dropdown-item">Other Tech Services</a>
+                            </div>
+                        </div>
+                        
+                        <!-- Student Corner Dropdown -->
+                        <div class="relative dropdown">
+                            <button class="nav-link dropdown-toggle flex items-center">
+                                Student Corner <i class="fas fa-chevron-down ml-1 text-xs"></i>
+                            </button>
+                            <div class="dropdown-menu glassmorphic-card">
+                                <a href="courses.html" class="dropdown-item">Courses</a>
+                                <a href="courses.html#internship" class="dropdown-item">Internship Opportunities</a>
+                                <a href="student-projects.html" class="dropdown-item">Student Projects</a>
+                            </div>
+                        </div>
+                        
+                        <a href="contact.html" class="nav-link">Contact</a>
+                        <a href="courses.html" class="btn-primary">Join Now</a>
+                    </div>
+                </div>
+                
+                <!-- Mobile menu button -->
+                <div class="md:hidden">
+                    <button class="mobile-menu-toggle">
+                        <i class="fas fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Mobile menu -->
+        <div class="mobile-menu hidden md:hidden glassmorphic-card mx-4 mt-2">
+            <div class="px-2 pt-2 pb-3 space-y-1">
+                <a href="index.html" class="mobile-nav-link">Home</a>
+                <a href="about.html" class="mobile-nav-link">About</a>
+                <a href="services.html" class="mobile-nav-link">Services</a>
+                <a href="courses.html" class="mobile-nav-link">Courses</a>
+                <a href="student-projects.html" class="mobile-nav-link">Student Projects</a>
+                <a href="contact.html" class="mobile-nav-link">Contact</a>
+                <a href="courses.html" class="btn-primary w-full text-center mt-4">Join Now</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Animated Background -->
+    <div class="fixed inset-0 z-0">
+        <div class="floating-shape shape-1"></div>
+        <div class="floating-shape shape-2"></div>
+        <div class="floating-shape shape-3"></div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="py-32 relative z-10">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <div class="glassmorphic-card p-8">
+                <h1 class="text-4xl lg:text-5xl font-bold mb-6 neon-text-gradient">Our Services</h1>
+                <p class="text-xl text-gray-300">Professional tech solutions for your business needs</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Website Development Section -->
+    <section id="web-dev" class="py-20 relative z-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="glassmorphic-card p-8 mb-12">
+                <div class="grid lg:grid-cols-2 gap-12 items-center">
+                    <div>
+                        <div class="text-5xl mb-6 neon-icon">
+                            <i class="fas fa-globe"></i>
+                        </div>
+                        <h2 class="text-3xl font-bold mb-6 neon-text">Website Development</h2>
+                        <p class="text-gray-300 leading-relaxed mb-6">
+                            We create stunning, responsive websites that drive results. From simple landing pages to complex web applications, our team delivers modern, user-friendly solutions that help your business grow.
+                        </p>
+                        <ul class="space-y-3 text-gray-300">
+                            <li class="flex items-center"><i class="fas fa-check text-cyan-400 mr-3"></i>Responsive Design</li>
+                            <li class="flex items-center"><i class="fas fa-check text-cyan-400 mr-3"></i>E-commerce Solutions</li>
+                            <li class="flex items-center"><i class="fas fa-check text-cyan-400 mr-3"></i>Content Management Systems</li>
+                            <li class="flex items-center"><i class="fas fa-check text-cyan-400 mr-3"></i>Performance Optimization</li>
+                            <li class="flex items-center"><i class="fas fa-check text-cyan-400 mr-3"></i>SEO Integration</li>
+                        </ul>
+                    </div>
+                    <div class="grid grid-cols-2 gap-4">
+                        <div class="glassmorphic-card p-4 text-center">
+                            <i class="fas fa-mobile-alt text-2xl mb-2 neon-icon"></i>
+                            <h4 class="font-semibold mb-1">Responsive</h4>
+                            <p class="text-sm text-gray-400">Mobile-first design</p>
+                        </div>
+                        <div class="glassmorphic-card p-4 text-center">
+                            <i class="fas fa-tachometer-alt text-2xl mb-2 neon-icon"></i>
+                            <h4 class="font-semibold mb-1">Fast Loading</h4>
+                            <p class="text-sm text-gray-400">Optimized performance</p>
+                        </div>
+                        <div class="glassmorphic-card p-4 text-center">
+                            <i class="fas fa-search text-2xl mb-2 neon-icon"></i>
+                            <h4 class="font-semibold mb-1">SEO Ready</h4>
+                            <p class="text-sm text-gray-400">Search optimized</p>
+                        </div>
+                        <div class="glassmorphic-card p-4 text-center">
+                            <i class="fas fa-shield-alt text-2xl mb-2 neon-icon"></i>
+                            <h4 class="font-semibold mb-1">Secure</h4>
+                            <p class="text-sm text-gray-400">SSL & security</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- App Development Section -->
+    <section id="app-dev" class="py-20 relative z-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="glassmorphic-card p-8 mb-12">
+                <div class="grid lg:grid-cols-2 gap-12 items-center">
+                    <div class="lg:order-2">
+                        <div class="text-5xl mb-6 neon-icon">
+                            <i class="fas fa-mobile-alt"></i>
+                        </div>
+                        <h2 class="text-3xl font-bold mb-6 neon-text">App Development</h2>
+                        <p class="text-gray-300 leading-relaxed mb-6">
+                            Transform your ideas into powerful mobile and desktop applications. We develop cross-platform apps that provide exceptional user experiences and drive engagement.
+                        </p>
+                        <ul class="space-y-3 text-gray-300">
+                            <li class="flex items-center"><i class="fas fa-check text-cyan-400 mr-3"></i>Native Mobile Apps (iOS/Android)</li>
+                            <li class="flex items-center"><i class="fas fa-check text-cyan-400 mr-3"></i>Cross-Platform Solutions</li>
+                            <li class="flex items-center"><i class="fas fa-check text-cyan-400 mr-3"></i>Desktop Applications</li>
+                            <li class="flex items-center"><i class="fas fa-check text-cyan-400 mr-3"></i>Progressive Web Apps</li>
+                            <li class="flex items-center"><i class="fas fa-check text-cyan-400 mr-3"></i>App Store Deployment</li>
+                        </ul>
+                    </div>
+                    <div class="lg:order-1 grid grid-cols-2 gap-4">
+                        <div class="glassmorphic-card p-4 text-center">
+                            <i class="fab fa-android text-2xl mb-2 neon-icon"></i>
+                            <h4 class="font-semibold mb-1">Android</h4>
+                            <p class="text-sm text-gray-400">Native development</p>
+                        </div>
+                        <div class="glassmorphic-card p-4 text-center">
+                            <i class="fab fa-apple text-2xl mb-2 neon-icon"></i>
+                            <h4 class="font-semibold mb-1">iOS</h4>
+                            <p class="text-sm text-gray-400">App Store ready</p>
+                        </div>
+                        <div class="glassmorphic-card p-4 text-center">
+                            <i class="fas fa-laptop text-2xl mb-2 neon-icon"></i>
+                            <h4 class="font-semibold mb-1">Desktop</h4>
+                            <p class="text-sm text-gray-400">Cross-platform</p>
+                        </div>
+                        <div class="glassmorphic-card p-4 text-center">
+                            <i class="fas fa-cloud text-2xl mb-2 neon-icon"></i>
+                            <h4 class="font-semibold mb-1">Cloud</h4>
+                            <p class="text-sm text-gray-400">Scalable backend</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Custom Software Section -->
+    <section id="custom-software" class="py-20 relative z-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="glassmorphic-card p-8 mb-12">
+                <div class="grid lg:grid-cols-2 gap-12 items-center">
+                    <div>
+                        <div class="text-5xl mb-6 neon-icon">
+                            <i class="fas fa-cogs"></i>
+                        </div>
+                        <h2 class="text-3xl font-bold mb-6 neon-text">Custom Software Solutions</h2>
+                        <p class="text-gray-300 leading-relaxed mb-6">
+                            Every business is unique, and so are its challenges. We develop custom software solutions tailored to your specific needs, helping you streamline operations and achieve your goals.
+                        </p>
+                        <ul class="space-y-3 text-gray-300">
+                            <li class="flex items-center"><i class="fas fa-check text-cyan-400 mr-3"></i>Enterprise Software</li>
+                            <li class="flex items-center"><i class="fas fa-check text-cyan-400 mr-3"></i>Database Management Systems</li>
+                            <li class="flex items-center"><i class="fas fa-check text-cyan-400 mr-3"></i>API Development & Integration</li>
+                            <li class="flex items-center"><i class="fas fa-check text-cyan-400 mr-3"></i>Automation Solutions</li>
+                            <li class="flex items-center"><i class="fas fa-check text-cyan-400 mr-3"></i>Cloud Migration</li>
+                        </ul>
+                    </div>
+                    <div class="grid grid-cols-2 gap-4">
+                        <div class="glassmorphic-card p-4 text-center">
+                            <i class="fas fa-database text-2xl mb-2 neon-icon"></i>
+                            <h4 class="font-semibold mb-1">Database</h4>
+                            <p class="text-sm text-gray-400">Robust data solutions</p>
+                        </div>
+                        <div class="glassmorphic-card p-4 text-center">
+                            <i class="fas fa-plug text-2xl mb-2 neon-icon"></i>
+                            <h4 class="font-semibold mb-1">API</h4>
+                            <p class="text-sm text-gray-400">Seamless integration</p>
+                        </div>
+                        <div class="glassmorphic-card p-4 text-center">
+                            <i class="fas fa-robot text-2xl mb-2 neon-icon"></i>
+                            <h4 class="font-semibold mb-1">Automation</h4>
+                            <p class="text-sm text-gray-400">Process optimization</p>
+                        </div>
+                        <div class="glassmorphic-card p-4 text-center">
+                            <i class="fas fa-cloud-upload-alt text-2xl mb-2 neon-icon"></i>
+                            <h4 class="font-semibold mb-1">Cloud</h4>
+                            <p class="text-sm text-gray-400">Scalable infrastructure</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Other Tech Services Section -->
+    <section id="tech-services" class="py-20 relative z-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="glassmorphic-card p-8 mb-12">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl font-bold mb-4 neon-text-gradient">Other Tech Services</h2>
+                    <p class="text-xl text-gray-300">Comprehensive technology solutions for modern businesses</p>
+                </div>
+                
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <div class="glassmorphic-card p-6 text-center service-card">
+                        <div class="text-4xl mb-4 neon-icon">
+                            <i class="fas fa-palette"></i>
+                        </div>
+                        <h3 class="text-lg font-bold mb-3">UI/UX Design</h3>
+                        <p class="text-gray-300 text-sm mb-4">Create intuitive and visually appealing user interfaces</p>
+                        <ul class="text-xs text-gray-400 space-y-1">
+                            <li>• User Research & Analysis</li>
+                            <li>• Wireframing & Prototyping</li>
+                            <li>• Visual Design</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="glassmorphic-card p-6 text-center service-card">
+                        <div class="text-4xl mb-4 neon-icon">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <h3 class="text-lg font-bold mb-3">Cybersecurity</h3>
+                        <p class="text-gray-300 text-sm mb-4">Protect your digital assets and infrastructure</p>
+                        <ul class="text-xs text-gray-400 space-y-1">
+                            <li>• Security Audits</li>
+                            <li>• Vulnerability Testing</li>
+                            <li>• Security Training</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="glassmorphic-card p-6 text-center service-card">
+                        <div class="text-4xl mb-4 neon-icon">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                        <h3 class="text-lg font-bold mb-3">Data Analytics</h3>
+                        <p class="text-gray-300 text-sm mb-4">Transform data into actionable business insights</p>
+                        <ul class="text-xs text-gray-400 space-y-1">
+                            <li>• Business Intelligence</li>
+                            <li>• Data Visualization</li>
+                            <li>• Predictive Analytics</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="glassmorphic-card p-6 text-center service-card">
+                        <div class="text-4xl mb-4 neon-icon">
+                            <i class="fas fa-headset"></i>
+                        </div>
+                        <h3 class="text-lg font-bold mb-3">IT Consulting</h3>
+                        <p class="text-gray-300 text-sm mb-4">Strategic technology guidance for your business</p>
+                        <ul class="text-xs text-gray-400 space-y-1">
+                            <li>• Technology Strategy</li>
+                            <li>• Digital Transformation</li>
+                            <li>• Process Optimization</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="glassmorphic-card p-6 text-center service-card">
+                        <div class="text-4xl mb-4 neon-icon">
+                            <i class="fas fa-wrench"></i>
+                        </div>
+                        <h3 class="text-lg font-bold mb-3">Maintenance & Support</h3>
+                        <p class="text-gray-300 text-sm mb-4">Ongoing technical support and system maintenance</p>
+                        <ul class="text-xs text-gray-400 space-y-1">
+                            <li>• 24/7 Technical Support</li>
+                            <li>• System Updates</li>
+                            <li>• Performance Monitoring</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="glassmorphic-card p-6 text-center service-card">
+                        <div class="text-4xl mb-4 neon-icon">
+                            <i class="fas fa-graduation-cap"></i>
+                        </div>
+                        <h3 class="text-lg font-bold mb-3">Training & Workshops</h3>
+                        <p class="text-gray-300 text-sm mb-4">Upskill your team with cutting-edge technologies</p>
+                        <ul class="text-xs text-gray-400 space-y-1">
+                            <li>• Corporate Training</li>
+                            <li>• Technical Workshops</li>
+                            <li>• Certification Programs</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Our Services -->
+    <section class="py-20 relative z-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="glassmorphic-card p-8">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl font-bold mb-4 neon-text-gradient">Why Choose Our Services?</h2>
+                    <p class="text-xl text-gray-300">We deliver excellence through innovation and expertise</p>
+                </div>
+                
+                <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+                    <div class="text-center">
+                        <div class="text-4xl mb-4 neon-icon">
+                            <i class="fas fa-award"></i>
+                        </div>
+                        <h3 class="text-lg font-bold mb-2">Quality Assurance</h3>
+                        <p class="text-gray-300 text-sm">Rigorous testing and quality control processes</p>
+                    </div>
+                    
+                    <div class="text-center">
+                        <div class="text-4xl mb-4 neon-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <h3 class="text-lg font-bold mb-2">Timely Delivery</h3>
+                        <p class="text-gray-300 text-sm">On-time project completion with regular updates</p>
+                    </div>
+                    
+                    <div class="text-center">
+                        <div class="text-4xl mb-4 neon-icon">
+                            <i class="fas fa-dollar-sign"></i>
+                        </div>
+                        <h3 class="text-lg font-bold mb-2">Competitive Pricing</h3>
+                        <p class="text-gray-300 text-sm">Affordable solutions without compromising quality</p>
+                    </div>
+                    
+                    <div class="text-center">
+                        <div class="text-4xl mb-4 neon-icon">
+                            <i class="fas fa-handshake"></i>
+                        </div>
+                        <h3 class="text-lg font-bold mb-2">Long-term Partnership</h3>
+                        <p class="text-gray-300 text-sm">Ongoing support and maintenance services</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="py-20 relative z-10">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <div class="glassmorphic-card p-12">
+                <h2 class="text-4xl font-bold mb-6 neon-text-gradient">Ready to Start Your Project?</h2>
+                <p class="text-xl text-gray-300 mb-8">
+                    Let's discuss how we can help transform your ideas into reality
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                    <a href="contact.html" class="btn-primary">
+                        <i class="fas fa-rocket mr-2"></i>Get Started Today
+                    </a>
+                    <a href="tel:+919334826617" class="btn-secondary">
+                        <i class="fas fa-phone mr-2"></i>Call Us Now
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black bg-opacity-50 py-12 relative z-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <div class="flex items-center space-x-3 mb-4">
+                        <img src="assets/logo.svg" alt="DEV LABS" class="h-8 w-8">
+                        <span class="text-xl font-bold neon-text">DEV LABS</span>
+                    </div>
+                    <p class="text-gray-400">School of Advance Computing - Transforming education through technology.</p>
+                </div>
+                
+                <div>
+                    <h3 class="text-lg font-semibold mb-4 neon-text">Quick Links</h3>
+                    <ul class="space-y-2">
+                        <li><a href="about.html" class="text-gray-400 hover:text-cyan-400 transition-colors">About Us</a></li>
+                        <li><a href="courses.html" class="text-gray-400 hover:text-cyan-400 transition-colors">Courses</a></li>
+                        <li><a href="services.html" class="text-gray-400 hover:text-cyan-400 transition-colors">Services</a></li>
+                        <li><a href="contact.html" class="text-gray-400 hover:text-cyan-400 transition-colors">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="text-lg font-semibold mb-4 neon-text">Contact Info</h3>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><i class="fas fa-phone mr-2"></i>+91 93348 26617</li>
+                        <li><i class="fas fa-envelope mr-2"></i>mail2devlabs@gmail.com</li>
+                        <li><i class="fas fa-map-marker-alt mr-2"></i>Dighi Kala East, Near TVS Agency, Hajipur, 844102</li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="text-lg font-semibold mb-4 neon-text">Follow Us</h3>
+                    <div class="flex space-x-4">
+                        <a href="https://instagram.com/devlabs.org.in" class="text-cyan-400 hover:text-purple-400 transition-colors">
+                            <i class="fab fa-instagram text-xl"></i>
+                        </a>
+                        <a href="#" class="text-cyan-400 hover:text-purple-400 transition-colors">
+                            <i class="fab fa-facebook text-xl"></i>
+                        </a>
+                        <a href="#" class="text-cyan-400 hover:text-purple-400 transition-colors">
+                            <i class="fab fa-linkedin text-xl"></i>
+                        </a>
+                        <a href="#" class="text-cyan-400 hover:text-purple-400 transition-colors">
+                            <i class="fab fa-twitter text-xl"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
+                <p>&copy; 2024 DEV LABS. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Contact Button -->
+    <div class="floating-contact-btn">
+        <a href="https://wa.me/919334826617" target="_blank" class="contact-btn-link">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="js/main.js"></script>
+</body>
+</html>

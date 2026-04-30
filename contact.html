@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - DEV LABS</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-gray-900 text-white overflow-x-hidden">
+    <!-- Navigation -->
+    <nav class="fixed top-0 left-0 right-0 z-50 glassmorphic-nav">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                <!-- Logo -->
+                <div class="flex items-center">
+                    <a href="index.html" class="flex items-center space-x-3">
+                        <img src="assets/logo.svg" alt="DEV LABS" class="h-10 w-10">
+                        <span class="text-xl font-bold neon-text">DEV LABS</span>
+                    </a>
+                </div>
+                
+                <!-- Desktop Navigation -->
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8">
+                        <a href="index.html" class="nav-link">Home</a>
+                        <a href="about.html" class="nav-link">About</a>
+                        
+                        <!-- Services Dropdown -->
+                        <div class="relative dropdown">
+                            <button class="nav-link dropdown-toggle flex items-center">
+                                Services <i class="fas fa-chevron-down ml-1 text-xs"></i>
+                            </button>
+                            <div class="dropdown-menu glassmorphic-card">
+                                <a href="services.html#web-dev" class="dropdown-item">Website Development</a>
+                                <a href="services.html#app-dev" class="dropdown-item">App Development</a>
+                                <a href="services.html#custom-software" class="dropdown-item">Custom Software Solutions</a>
+                                <a href="services.html#tech-services" class="dropdown-item">Other Tech Services</a>
+                            </div>
+                        </div>
+                        
+                        <!-- Student Corner Dropdown -->
+                        <div class="relative dropdown">
+                            <button class="nav-link dropdown-toggle flex items-center">
+                                Student Corner <i class="fas fa-chevron-down ml-1 text-xs"></i>
+                            </button>
+                            <div class="dropdown-menu glassmorphic-card">
+                                <a href="courses.html" class="dropdown-item">Courses</a>
+                                <a href="courses.html#internship" class="dropdown-item">Internship Opportunities</a>
+                                <a href="student-projects.html" class="dropdown-item">Student Projects</a>
+                            </div>
+                        </div>
+                        
+                        <a href="contact.html" class="nav-link active">Contact</a>
+                        <a href="courses.html" class="btn-primary">Join Now</a>
+                    </div>
+                </div>
+                
+                <!-- Mobile menu button -->
+                <div class="md:hidden">
+                    <button class="mobile-menu-toggle">
+                        <i class="fas fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Mobile menu -->
+        <div class="mobile-menu hidden md:hidden glassmorphic-card mx-4 mt-2">
+            <div class="px-2 pt-2 pb-3 space-y-1">
+                <a href="index.html" class="mobile-nav-link">Home</a>
+                <a href="about.html" class="mobile-nav-link">About</a>
+                <a href="services.html" class="mobile-nav-link">Services</a>
+                <a href="courses.html" class="mobile-nav-link">Courses</a>
+                <a href="student-projects.html" class="mobile-nav-link">Student Projects</a>
+                <a href="contact.html" class="mobile-nav-link">Contact</a>
+                <a href="courses.html" class="btn-primary w-full text-center mt-4">Join Now</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Animated Background -->
+    <div class="fixed inset-0 z-0">
+        <div class="floating-shape shape-1"></div>
+        <div class="floating-shape shape-2"></div>
+        <div class="floating-shape shape-3"></div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="py-32 relative z-10">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <div class="glassmorphic-card p-8">
+                <h1 class="text-4xl lg:text-5xl font-bold mb-6 neon-text-gradient">Contact Us</h1>
+                <p class="text-xl text-gray-300">Get in touch with us for inquiries, admissions, or support</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Content Section -->
+    <section class="py-20 relative z-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-12">
+                <!-- Contact Form -->
+                <div class="glassmorphic-card p-8">
+                    <h2 class="text-2xl font-bold mb-6 neon-text">Send us a Message</h2>
+                    <form id="contact-form" class="space-y-6">
+                        <div>
+                            <label for="name" class="block text-sm font-medium mb-2">Full Name</label>
+                            <input 
+                                type="text" 
+                                id="name" 
+                                name="name" 
+                                required 
+                                class="contact-input"
+                                placeholder="Enter your full name"
+                            >
+                        </div>
+                        
+                        <div>
+                            <label for="email" class="block text-sm font-medium mb-2">Email Address</label>
+                            <input 
+                                type="email" 
+                                id="email" 
+                                name="email" 
+                                required 
+                                class="contact-input"
+                                placeholder="Enter your email address"
+                            >
+                        </div>
+                        
+                        <div>
+                            <label for="phone" class="block text-sm font-medium mb-2">Phone Number</label>
+                            <input 
+                                type="tel" 
+                                id="phone" 
+                                name="phone" 
+                                class="contact-input"
+                                placeholder="Enter your phone number"
+                            >
+                        </div>
+                        
+                        <div>
+                            <label for="subject" class="block text-sm font-medium mb-2">Subject</label>
+                            <select id="subject" name="subject" required class="contact-input">
+                                <option value="">Select a subject</option>
+                                <option value="course-inquiry">Course Inquiry</option>
+                                <option value="admission">Admission</option>
+                                <option value="service-request">Service Request</option>
+                                <option value="internship">Internship Application</option>
+                                <option value="project-submission">Project Submission</option>
+                                <option value="general">General Inquiry</option>
+                                <option value="support">Technical Support</option>
+                            </select>
+                        </div>
+                        
+                        <div>
+                            <label for="message" class="block text-sm font-medium mb-2">Message</label>
+                            <textarea 
+                                id="message" 
+                                name="message" 
+                                rows="5" 
+                                required 
+                                class="contact-input"
+                                placeholder="Enter your message here..."
+                            ></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn-primary w-full">
+                            <i class="fas fa-paper-plane mr-2"></i>Send Message
+                        </button>
+                    </form>
+                    
+                    <!-- Form Status -->
+                    <div id="form-status" class="mt-4 hidden">
+                        <div id="form-success" class="bg-green-500/20 border border-green-500 text-green-400 px-4 py-3 rounded-lg hidden">
+                            <i class="fas fa-check-circle mr-2"></i>
+                            Message sent successfully! We'll get back to you soon.
+                        </div>
+                        <div id="form-error" class="bg-red-500/20 border border-red-500 text-red-400 px-4 py-3 rounded-lg hidden">
+                            <i class="fas fa-exclamation-circle mr-2"></i>
+                            There was an error sending your message. Please try again or contact us directly.
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Contact Information -->
+                <div class="space-y-8">
+                    <!-- Contact Details -->
+                    <div class="glassmorphic-card p-8">
+                        <h2 class="text-2xl font-bold mb-6 neon-text">Get in Touch</h2>
+                        <div class="space-y-6">
+                            <div class="flex items-start space-x-4">
+                                <div class="text-2xl neon-icon">
+                                    <i class="fas fa-phone"></i>
+                                </div>
+                                <div>
+                                    <h3 class="font-semibold mb-1">Phone</h3>
+                                    <p class="text-gray-300">+91 93348 26617</p>
+                                    <a href="tel:+919334826617" class="text-cyan-400 hover:text-cyan-300 transition-colors text-sm">
+                                        Click to call
+                                    </a>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start space-x-4">
+                                <div class="text-2xl neon-icon">
+                                    <i class="fas fa-envelope"></i>
+                                </div>
+                                <div>
+                                    <h3 class="font-semibold mb-1">Email</h3>
+                                    <p class="text-gray-300">mail2devlabs@gmail.com</p>
+                                    <a href="mailto:mail2devlabs@gmail.com" class="text-cyan-400 hover:text-cyan-300 transition-colors text-sm">
+                                        Send email
+                                    </a>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start space-x-4">
+                                <div class="text-2xl neon-icon">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                </div>
+                                <div>
+                                    <h3 class="font-semibold mb-1">Address</h3>
+                                    <p class="text-gray-300">Dighi Kala East, Near TVS Agency</p>
+                                    <p class="text-gray-300">Hajipur, 844102</p>
+                                    <a href="https://maps.app.goo.gl/fJ2ex8d2iYpc1vTa6" target="_blank" class="text-cyan-400 hover:text-cyan-300 transition-colors text-sm">
+                                        View on map
+                                    </a>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start space-x-4">
+                                <div class="text-2xl neon-icon">
+                                    <i class="fab fa-instagram"></i>
+                                </div>
+                                <div>
+                                    <h3 class="font-semibold mb-1">Instagram</h3>
+                                    <p class="text-gray-300">@devlabs.org.in</p>
+                                    <a href="https://instagram.com/devlabs.org.in" target="_blank" class="text-cyan-400 hover:text-cyan-300 transition-colors text-sm">
+                                        Follow us
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Quick Actions -->
+                    <div class="glassmorphic-card p-8">
+                        <h2 class="text-2xl font-bold mb-6 neon-text">Quick Actions</h2>
+                        <div class="space-y-4">
+                            <a href="https://wa.me/919334826617" target="_blank" class="btn-secondary w-full text-center">
+                                <i class="fab fa-whatsapp mr-2"></i>WhatsApp Chat
+                            </a>
+                            <a href="tel:+919334826617" class="btn-outline w-full text-center">
+                                <i class="fas fa-phone mr-2"></i>Call Now
+                            </a>
+                            <a href="courses.html" class="btn-primary w-full text-center">
+                                <i class="fas fa-graduation-cap mr-2"></i>View Courses
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map Section -->
+    <section class="py-20 relative z-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="glassmorphic-card p-8">
+                <div class="text-center mb-8">
+                    <h2 class="text-3xl font-bold mb-4 neon-text-gradient">Visit Our Campus</h2>
+                    <p class="text-xl text-gray-300">Find us at our modern tech education facility</p>
+                </div>
+                
+                <div class="rounded-lg overflow-hidden">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3594.712784865254!2d85.22411837606606!3d25.713931910576164!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39ed5d0073d755d9%3A0x9afeb84427bfab81!2sDev%20Labs!5e0!3m2!1sen!2sin!4v1748926752113!5m2!1sen!2sin" 
+                        width="100%" 
+                        height="450" 
+                        style="border:0;" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade"
+                        class="w-full rounded-lg"
+                    ></iframe>
+                </div>
+                
+                <div class="mt-6 text-center">
+                    <a href="https://maps.app.goo.gl/fJ2ex8d2iYpc1vTa6" target="_blank" class="btn-outline">
+                        <i class="fas fa-directions mr-2"></i>Get Directions
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Office Hours Section -->
+    <section class="py-20 relative z-10">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="glassmorphic-card p-8">
+                <div class="text-center mb-8">
+                    <h2 class="text-2xl font-bold mb-4 neon-text-gradient">Office Hours</h2>
+                    <p class="text-gray-300">We're here to help you during these hours</p>
+                </div>
+                
+                <div class="grid md:grid-cols-2 gap-8">
+                    <div class="text-center">
+                        <div class="text-3xl mb-4 neon-icon">
+                            <i class="fas fa-calendar-week"></i>
+                        </div>
+                        <h3 class="text-lg font-semibold mb-2">Weekdays</h3>
+                        <p class="text-gray-300">Monday - Friday</p>
+                        <p class="text-cyan-400 font-semibold">9:00 AM - 7:00 PM</p>
+                    </div>
+                    
+                    <div class="text-center">
+                        <div class="text-3xl mb-4 neon-icon">
+                            <i class="fas fa-calendar-day"></i>
+                        </div>
+                        <h3 class="text-lg font-semibold mb-2">Weekends</h3>
+                        <p class="text-gray-300">Saturday - Sunday</p>
+                        <p class="text-cyan-400 font-semibold">10:00 AM - 5:00 PM</p>
+                    </div>
+                </div>
+                
+                <div class="mt-8 text-center">
+                    <p class="text-gray-400 text-sm">
+                        <i class="fas fa-info-circle mr-2"></i>
+                        For urgent matters outside office hours, please WhatsApp us and we'll respond as soon as possible.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black bg-opacity-50 py-12 relative z-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <div class="flex items-center space-x-3 mb-4">
+                        <img src="assets/logo.svg" alt="DEV LABS" class="h-8 w-8">
+                        <span class="text-xl font-bold neon-text">DEV LABS</span>
+                    </div>
+                    <p class="text-gray-400">School of Advance Computing - Transforming education through technology.</p>
+                </div>
+                
+                <div>
+                    <h3 class="text-lg font-semibold mb-4 neon-text">Quick Links</h3>
+                    <ul class="space-y-2">
+                        <li><a href="about.html" class="text-gray-400 hover:text-cyan-400 transition-colors">About Us</a></li>
+                        <li><a href="courses.html" class="text-gray-400 hover:text-cyan-400 transition-colors">Courses</a></li>
+                        <li><a href="services.html" class="text-gray-400 hover:text-cyan-400 transition-colors">Services</a></li>
+                        <li><a href="contact.html" class="text-gray-400 hover:text-cyan-400 transition-colors">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="text-lg font-semibold mb-4 neon-text">Contact Info</h3>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><i class="fas fa-phone mr-2"></i>+91 93348 26617</li>
+                        <li><i class="fas fa-envelope mr-2"></i>mail2devlabs@gmail.com</li>
+                        <li><i class="fas fa-map-marker-alt mr-2"></i>Dighi Kala East, Near TVS Agency, Hajipur, 844102</li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="text-lg font-semibold mb-4 neon-text">Follow Us</h3>
+                    <div class="flex space-x-4">
+                        <a href="https://instagram.com/devlabs.org.in" class="text-cyan-400 hover:text-purple-400 transition-colors">
+                            <i class="fab fa-instagram text-xl"></i>
+                        </a>
+                        <a href="#" class="text-cyan-400 hover:text-purple-400 transition-colors">
+                            <i class="fab fa-facebook text-xl"></i>
+                        </a>
+                        <a href="#" class="text-cyan-400 hover:text-purple-400 transition-colors">
+                            <i class="fab fa-linkedin text-xl"></i>
+                        </a>
+                        <a href="#" class="text-cyan-400 hover:text-purple-400 transition-colors">
+                            <i class="fab fa-twitter text-xl"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
+                <p>&copy; 2024 DEV LABS. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Contact Button -->
+    <div class="floating-contact-btn">
+        <a href="https://wa.me/919334826617" target="_blank" class="contact-btn-link">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="js/main.js"></script>
+</body>
+</html>
